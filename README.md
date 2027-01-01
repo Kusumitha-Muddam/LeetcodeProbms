@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Kusumitha-Muddam/LeetcodeProbms/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Kusumitha-Muddam/LeetcodeProbms/tree/master/0042-trapping-rain-water) |
 | [0054-spiral-matrix](https://github.com/Kusumitha-Muddam/LeetcodeProbms/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Kusumitha-Muddam/LeetcodeProbms/tree/master/0059-spiral-matrix-ii) |
@@ -316,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Kusumitha-Muddam/LeetcodeProbms/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/Kusumitha-Muddam/LeetcodeProbms/tree/master/0073-set-matrix-zeroes) |
 | [0205-isomorphic-strings](https://github.com/Kusumitha-Muddam/LeetcodeProbms/tree/master/0205-isomorphic-strings) |
 | [0264-ugly-number-ii](https://github.com/Kusumitha-Muddam/LeetcodeProbms/tree/master/0264-ugly-number-ii) |
